@@ -1,0 +1,6 @@
+aspell
+chromium
+firefox
+galculator
+spotify-launcher
+spotify-player
