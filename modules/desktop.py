@@ -1,4 +1,4 @@
-from pkglist import PkgListModule
+from .pkgmodule import PkgListModule
 
 
 class DesktopModule(PkgListModule):

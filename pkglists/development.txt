@@ -21,4 +21,15 @@ vi
 vim
 wget
 which
-aur:yay
+yay
+neovim
+tmux
+direnv
+starship
+lazygit
+aur:lazydocker
+github-cli
+cloc
+aur:claude-code
+yazi
+

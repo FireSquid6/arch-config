@@ -9,13 +9,13 @@ class PkgListModule(Module):
         super().__init__(name=name, enabled=enabled, version=version)
 
     def pacman_packages(self) -> list[str]:
-        if (self.loadedPackages["official"] is None):
+        if (not "official" in self.loadedPackages):
             return []
 
         return self.loadedPackages["official"]
 
     def aur_packages(self) -> list[str]:
-        if (self.loadedPackages["aur"] is None):
+        if (not "aur" in self.loadedPackages):
             return []
 
         return self.loadedPackages["aur"]
