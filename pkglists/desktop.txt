@@ -106,3 +106,6 @@ obsidian
 
 discord
 aur:proton-mail
+
+aur:trayscale
+steam
